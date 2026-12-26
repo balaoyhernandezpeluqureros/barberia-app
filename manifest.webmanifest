@@ -1,0 +1,18 @@
+{
+  "name": "BALAO Y HERNANDEZ BARBEROS",
+  "short_name": "BALAO BARBEROS",
+  "description": "La barbería de la media",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "./escudo.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
