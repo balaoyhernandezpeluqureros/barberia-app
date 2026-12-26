@@ -4,8 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#000000">
+  <meta name="description" content="Reserva tu cita en BALAO Y HERNANDEZ BARBEROS">
+  <link rel="manifest" href="./manifest.webmanifest">
   <title>BALAO Y HERNANDEZ BARBEROS</title>
+
   <style>
+    * { box-sizing: border-box; }
+
     body {
       margin: 0;
       min-height: 100vh;
@@ -17,10 +22,19 @@
       justify-content: center;
       text-align: center;
     }
+
     .contenedor { padding: 25px; }
-    img { width: 150px; height: 150px; object-fit: contain; }
+
+    img {
+      width: 150px;
+      height: 150px;
+      object-fit: contain;
+    }
+
     h1 { font-size: 25px; }
+
     p { color: #fff; }
+
     a {
       display: inline-block;
       margin-top: 20px;
@@ -33,14 +47,26 @@
     }
   </style>
 </head>
+
 <body>
   <div class="contenedor">
-    <img src="escudo.png" alt="Escudo de la barbería">
+    <img src="./escudo.png" alt="Escudo de la barbería">
+
     <h1>BALAO Y HERNANDEZ BARBEROS</h1>
+
     <p>La barbería de la media</p>
+
     <a href="https://script.google.com/macros/s/AKfycbwyBI3G7cyghRLQjNM4FTkA2KNoCl7ZgbqliFTN6Ogi2fwghdYie6-31xGP2nW6CbQK/exec">
       RESERVAR CITA
     </a>
   </div>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js');
+      });
+    }
+  </script>
 </body>
 </html>
